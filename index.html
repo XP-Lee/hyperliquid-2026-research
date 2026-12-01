@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en" data-lang="en" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172028">
+<title>Hyperliquid in 2026: an onchain crypto exchange is becoming a 24/7 stock market</title><meta name="description" content="A December 2026 Hyperliquid research report on HIP-3 equity perps, trading volume, protocol revenue, HYPE buybacks, builder distribution and risks.">
+<link rel="canonical" href="https://xp-lee.github.io/hyperliquid-2026-research/"><link rel="alternate" hreflang="en" href="https://xp-lee.github.io/hyperliquid-2026-research/"><link rel="alternate" hreflang="zh-CN" href="https://xp-lee.github.io/hyperliquid-2026-research/zh/"><link rel="alternate" hreflang="x-default" href="https://xp-lee.github.io/hyperliquid-2026-research/">
+<link rel="stylesheet" href="./assets/styles.css"><link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Xp / Onchain Notes">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Hyperliquid in 2026: an onchain crypto exchange is becoming a 24/7 stock market">
+<meta property="og:description" content="A December 2026 Hyperliquid research report on HIP-3 equity perps, trading volume, protocol revenue, HYPE buybacks, builder distribution and risks.">
+<meta property="og:url" content="https://xp-lee.github.io/hyperliquid-2026-research/">
+<meta property="og:image" content="https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png">
+<meta property="og:image:secure_url" content="https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HIP-3 share of Hyperliquid daily perp volume, November 18–29, 2026. Shares drop on weekends and the Thanksgiving US market holiday.">
+<meta property="article:author" content="https://x.com/xbxlxp_lee">
+<meta property="article:published_time" content="2026-12-01T00:00:00+08:00">
+<meta property="article:modified_time" content="2026-12-01T00:00:00+08:00">
+<meta property="article:section" content="Hyperliquid research">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@xbxlxp_lee">
+<meta name="twitter:creator" content="@xbxlxp_lee">
+<meta name="twitter:title" content="Hyperliquid in 2026: an onchain crypto exchange is becoming a 24/7 stock market">
+<meta name="twitter:description" content="A December 2026 Hyperliquid research report on HIP-3 equity perps, trading volume, protocol revenue, HYPE buybacks, builder distribution and risks.">
+<meta name="twitter:image" content="https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png">
+<meta name="twitter:image:alt" content="HIP-3 share of Hyperliquid daily perp volume, November 18–29, 2026. Shares drop on weekends and the Thanksgiving US market holiday."><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hyperliquid in 2026: an onchain crypto exchange is becoming a 24/7 stock market", "description": "A December 2026 Hyperliquid research report on HIP-3 equity perps, trading volume, protocol revenue, HYPE buybacks, builder distribution and risks.", "mainEntityOfPage": "https://xp-lee.github.io/hyperliquid-2026-research/", "url": "https://xp-lee.github.io/hyperliquid-2026-research/", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "author": {"@type": "Person", "name": "Xp", "url": "https://x.com/xbxlxp_lee"}, "image": {"@type": "ImageObject", "url": "https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png", "width": 1200, "height": 630}, "timeRequired": "PT20M", "isPartOf": {"@type": "Blog", "name": "Onchain Notes", "url": "https://xp-lee.github.io/onchain-notes/"}}</script></head>
+<body><nav class="lang-switch" aria-label="Language / 语言"><a href="./zh/" class="" lang="zh-CN" hreflang="zh-CN">中文</a><a href="./" class="active" lang="en" hreflang="en" aria-current="page">EN</a></nav><article class="lang-pane lang-en" lang="en"><header class="masthead">
+  <div class="wrap">
+    <div class="topbar">
+      <span><a class="home-link" href="https://xp-lee.github.io/onchain-notes/"><b>Onchain Notes</b></a> Research</span>
+      <span>Data as of December 1, 2026</span>
+    </div>
+    <div class="mast-grid">
+      <div>
+        <h1>Hyperliquid in 2026: an onchain crypto exchange is becoming a 24/7 stock market</h1>
+        <p class="dek">It is still the clear leader in onchain perps, but what trades there has changed. Nearly 40% of volume now comes from equity, index and commodity contracts deployed by outside teams. This report uses the official API and public data to break down its scale, revenue, token, distribution layer and risks, and lists the metrics worth watching next.</p><p class="publication">By <a href="https://x.com/xbxlxp_lee">Xp</a> · ~20 min read · <time datetime="2026-12-01">December 1, 2026</time> · Personal views</p>
+      </div>
+      <figure class="rhythm" aria-label="HIP-3 markets' share of Hyperliquid daily perp volume, November 18 to 29, 2026">
+        <div class="cap-t">When US stocks close, HIP-3's share drops</div>
+        <div class="cap-s">HIP-3 share of Hyperliquid's daily perp volume, %, Nov 18–29, 2026. Full bar height = 50%</div>
+        <div class="cols">
+          <div class="col" style="height:82.6%"><span>41</span></div>
+          <div class="col" style="height:97.2%"><span>49</span></div>
+          <div class="col" style="height:81.2%"><span>41</span></div>
+          <div class="col we" style="height:26.4%"><span>13</span></div>
+          <div class="col we" style="height:42.8%"><span>21</span></div>
+          <div class="col" style="height:96.8%"><span>48</span></div>
+          <div class="col" style="height:95.4%"><span>48</span></div>
+          <div class="col" style="height:92.6%"><span>46</span></div>
+          <div class="col we" style="height:70%"><span>35</span></div>
+          <div class="col" style="height:79.6%"><span>40</span></div>
+          <div class="col we" style="height:31.4%"><span>16</span></div>
+          <div class="col we" style="height:35.4%"><span>18</span></div>
+        </div>
+        <div class="days">
+          <span><b>18</b>Wed</span><span><b>19</b>Thu</span><span><b>20</b>Fri</span><span><b>21</b>Sat</span><span><b>22</b>Sun</span><span><b>23</b>Mon</span><span><b>24</b>Tue</span><span><b>25</b>Wed</span><span><b>26</b>Thu*</span><span><b>27</b>Fri</span><span><b>28</b>Sat</span><span><b>29</b>Sun</span>
+        </div>
+        <div class="key"><span><i style="background:var(--sea-lt)"></i>US trading days</span><span><i style="background:#E39A82"></i>Weekends and US market holidays</span><span>* Thanksgiving, US markets closed</span><span>Dashed line = 25%</span></div>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="figs">
+    <div><span class="v">$11.6B</span><span class="k">24h perp volume, official API</span><span class="s">Core $7.14B + HIP-3 $4.44B</span></div>
+    <div><span class="v">51%</span><span class="k">Share of onchain perp volume</span><span class="s">55% of open interest, CoinMarketCap / DefiLlama</span></div>
+    <div><span class="v">$76.1M</span><span class="k">30-day protocol revenue, all spent buying back HYPE</span><span class="s">5.7% annualised buyback yield</span></div>
+    <div><span class="v">−30%</span><span class="k">Open interest vs. Sep 23 peak of $9.06B</span><span class="s">Now $5.28B</span></div>
+    <div><span class="v">97%</span><span class="k">Share of HIP-3 open interest on trade.xyz alone</span><span class="s">4 deployers with live markets</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="shell">
+
+<nav class="toc" aria-label="Contents">
+  <ol>
+    <li><a href="#en-s0"><span class="n">0</span>Five takeaways</a></li>
+    <li><a href="#en-s1"><span class="n">1</span>Scale and share</a></li>
+    <li><a href="#en-s2"><span class="n">2</span>Revenue and buybacks</a></li>
+    <li><a href="#en-s3"><span class="n">3</span>How HIP-3 changed volume</a></li>
+    <li><a href="#en-s4"><span class="n">4</span>New revenue lines</a></li>
+    <li><a href="#en-s5"><span class="n">5</span>Distribution layer</a></li>
+    <li><a href="#en-s6"><span class="n">6</span>HLP and liquidations</a></li>
+    <li><a href="#en-s7"><span class="n">7</span>HYPE supply and demand</a></li>
+    <li><a href="#en-s8"><span class="n">8</span>2026 timeline</a></li>
+    <li><a href="#en-s9"><span class="n">9</span>Risks and metrics</a></li>
+    <li><a href="#en-s10"><span class="n">10</span>Sources and methods</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<section id="en-s0">
+  <h2>Five takeaways</h2>
+  <p class="sub">Conclusions first. Each one is backed by data and sources in the sections that follow.</p>
+  <ol class="judg">
+    <li><div>
+      <div class="t">Its market share is holding, but the market itself is shrinking</div>
+      <div class="d">Hyperliquid has 51% of onchain perp volume and 55% of open interest, 5.2 times Lighter's volume and 6.2 times Aster's. But open interest has fallen from $9.06B on September 23 to $5.28B, down 30% in 30 days. It is winning on share. It can't escape crypto-wide deleveraging.</div>
+    </div></li>
+    <li><div>
+      <div class="t">HIP-3 has turned a crypto exchange into a market for almost anything</div>
+      <div class="d">Markets deployed by outside teams now account for about 39% of volume and 41% of open interest, mostly US stocks. Their volume share follows the US equity calendar: 40% to 49% on trading days, 13% to 21% on weekends. That is new growth, and also a new concentration risk, because 97% of HIP-3 open interest sits with one deployer, trade.xyz.</div>
+    </div></li>
+    <li><div>
+      <div class="t">Value flows straight back to the token, but supply depends on the team's restraint</div>
+      <div class="d">All protocol revenue goes to buybacks: $76.1M of HYPE bought in 30 days, about 1.1M tokens. The vesting schedule lets the team unlock about 9.9M HYPE a month, roughly 9 times that. Actual distributions have stayed far below the schedule, but HYPE's net supply now rests on a commitment that isn't written into any contract.</div>
+    </div></li>
+    <li><div>
+      <div class="t">The distribution layer is thin but expensive</div>
+      <div class="d">164 builder-code frontends routed only about 10.6% of volume over 7 days, yet charged an extra 4.3 basis points on average, almost the same as the protocol's own 4.5 bps base taker fee. Trading through a wallet or app costs nearly twice as much as trading direct. The fastest-growing entry points are wallets and social apps, not pro terminals.</div>
+    </div></li>
+    <li><div>
+      <div class="t">The main risks have shifted from exploits to regulation and governance</div>
+      <div class="d">Neither 2026 manipulation incident cost HLP more than $1.5M, far less than the 2025 JELLY episode. The rising risks are elsewhere: regulator warnings in Hong Kong, the UK and Singapore; 47.5% of staked HYPE sitting with Foundation validators; and the legal grey zone around equity perps.</div>
+    </div></li>
+  </ol>
+</section>
+
+<section id="en-s1">
+  <h2>Scale and share: it has won onchain, but centralised exchanges are still far ahead</h2>
+  <p class="sub">The onchain contest is largely settled. The next competitors are centralised exchanges and traditional futures markets.</p>
+  <div class="prose">
+    <p class="lede">The official API snapshot at 05:59 UTC on December 1 shows $11.6B of 24-hour perp volume: $7.14B across 235 core markets and $4.44B on HIP-3 markets. CoinMarketCap put it at $10.08B on November 30. Either way, it is more than five times the size of the runner-up.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Metric</th><th class="r">Hyperliquid</th><th class="r">Lighter</th><th class="r">Aster</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td class="nm">24h volume</td><td class="r">$10.08B</td><td class="r">$1.94B</td><td class="r">$1.62B</td></tr>
+        <tr><td class="nm">7-day volume</td><td class="r">$59.06B</td><td class="r">$11.83B</td><td class="r">$11.20B</td></tr>
+        <tr><td class="nm">Open interest (incl. HIP-3)</td><td class="r">$5.28B</td><td class="r">$532.2M</td><td class="r">$1.05B</td></tr>
+        <tr><td class="nm">Live perp markets</td><td class="r">358</td><td class="r">205</td><td class="r">586</td></tr>
+        <tr><td class="nm">Base fees<small>taker / maker</small></td><td class="r">0.045% / 0.015%</td><td class="r">0% / 0%<br><small>Standard accounts</small></td><td class="r">0.04% / 0%</td></tr>
+        <tr><td class="nm">BTC depth<small>within ±0.1% of mid</small></td><td class="r">$39.6M</td><td class="r">$14.5M</td><td class="r">$13.6M</td></tr>
+        <tr><td class="nm">BTC slippage, $1M market order</td><td class="r">0.93 bps</td><td class="r">1.9 bps</td><td class="r">0.90 bps</td></tr>
+        <tr class="hl"><td class="nm">30-day token buybacks</td><td class="r">$76.1M</td><td class="r">$3.6M</td><td class="r">$2.8M</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Source: <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>, November 30, 2026. Volume uses CoinMarketCap for every venue; open interest and buybacks come from DefiLlama and each venue's API; depth and slippage are the median of Castle's daily order-book readings.</p>
+  </div>
+
+  <div class="prose">
+    <p>Three things stand out. First, Lighter charges zero on standard accounts and still does a fifth of Hyperliquid's volume. At this scale, <strong>depth and product breadth keep traders better than low fees do</strong>. Second, Aster actually has less slippage on large ETH orders (0.59 bps vs. 1.4 bps), so Hyperliquid's liquidity edge is mostly a BTC edge. Third, buybacks differ by more than 20 times, which gives HYPE a completely different valuation logic from its rivals' tokens.</p>
+    <p>Against the whole market, the gap is still wide. On November 19, Hyperliquid's 24-hour volume was only 14% of Binance futures ($9.53B vs. $67.98B). Its core markets are also highly concentrated: BTC alone is 67.2% of core volume, and BTC plus ETH is 78.1%. In the December 1 snapshot, HYPE and ZEC were each about 7%, and every other coin was under 2%. Spot trades about $143M a day, less than 1.3% of perp volume.</p>
+  </div>
+</section>
+
+<section id="en-s2">
+  <h2>Revenue and buybacks: a machine that turns fees straight into token demand</h2>
+  <p class="sub">The protocol keeps no profit; all revenue becomes buy pressure on HYPE. Value accrual is transparent, but revenue tracks volume one-for-one.</p>
+
+  <div class="flow" role="img" aria-label="How fees paid by traders over 30 days are allocated">
+    <div><span class="p">$99.2M</span><span class="w">Fees paid by traders</span><span class="x">30 days to November 29, across perps, spot, HIP-3 and HIP-4</span></div>
+    <div><span class="p">77%</span><span class="w">Counted as protocol revenue</span><span class="x">$76.1M, about $2.5M a day, ranking 3rd among all crypto protocols</span></div>
+    <div><span class="p">100%</span><span class="w">Goes to buybacks</span><span class="x">The Assistance Fund buys HYPE automatically onchain; validators voted to treat those tokens as burned</span></div>
+    <div><span class="p">23%</span><span class="w">Goes elsewhere</span><span class="x">Builder-code frontends, HIP-3 deployers, and the HLP vault (1% of perp and spot fees)</span></div>
+  </div>
+  <p class="cap">Source: <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> citing DefiLlama, updated November 30, 2026. Since August 27, DefiLlama's revenue figure also includes Hyperliquid's share of USDC reserve yield.</p>
+
+  <h3>Revenue is moving sideways in a range</h3>
+  <figure>
+    <div role="img" aria-label="Hyperliquid weekly protocol revenue, weeks of September 7 to November 23, 2026">
+      <div class="bar"><span class="l">Sep 7</span><span class="tr"><span class="f" style="width:76.3%"></span></span><span class="v">$15.50M</span></div>
+      <div class="bar"><span class="l">Sep 14</span><span class="tr"><span class="f" style="width:95.2%"></span></span><span class="v">$19.33M</span></div>
+      <div class="bar"><span class="l">Sep 21</span><span class="tr"><span class="f" style="width:92.3%"></span></span><span class="v">$18.74M</span></div>
+      <div class="bar"><span class="l">Sep 28</span><span class="tr"><span class="f" style="width:72.1%"></span></span><span class="v">$14.65M</span></div>
+      <div class="bar"><span class="l">Oct 5</span><span class="tr"><span class="f" style="width:70.8%"></span></span><span class="v">$14.39M</span></div>
+      <div class="bar"><span class="l">Oct 12</span><span class="tr"><span class="f" style="width:80.8%"></span></span><span class="v">$16.41M</span></div>
+      <div class="bar"><span class="l">Oct 19</span><span class="tr"><span class="f" style="width:72.6%"></span></span><span class="v">$14.74M</span></div>
+      <div class="bar"><span class="l">Oct 26</span><span class="tr"><span class="f" style="width:83.1%"></span></span><span class="v">$16.87M</span></div>
+      <div class="bar"><span class="l">Nov 2</span><span class="tr"><span class="f" style="width:78.4%"></span></span><span class="v">$15.92M</span></div>
+      <div class="bar"><span class="l">Nov 9</span><span class="tr"><span class="f" style="width:96.2%"></span></span><span class="v">$19.53M</span></div>
+      <div class="bar a"><span class="l">Nov 16</span><span class="tr"><span class="f" style="width:100%"></span></span><span class="v">$20.31M</span></div>
+      <div class="bar"><span class="l">Nov 23</span><span class="tr"><span class="f" style="width:87.8%"></span></span><span class="v">$17.83M</span></div>
+    </div>
+    <figcaption>Weekly protocol revenue, by week starting. Source: DefiLlama via Castle Labs. The last 12 weeks ranged from $14.4M to $20.3M with no clear trend.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <p>Open interest fell 30% in 30 days, yet weekly revenue sits near the top of its range. That suggests volume is coming from turnover rather than leverage build-up, helped in part by HIP-3 equity markets filling in while crypto trading was quiet.</p>
+    <p>The gap between gross fees and protocol revenue is widening, though. 21Shares' first-half review found gross fees up 31% year over year to $419.3M in H1 2026, while core protocol revenue fell 3.8% to $305.3M, because HIP-3 deployers can keep up to half the fees on their markets. Cumulatively since December 23, 2024, traders have paid $1.81B in fees and $1.48B has counted as revenue, a ratio of 82%. Over the last 30 days that ratio has fallen to 77%.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Product line</th><th class="r">Cumulative fees</th><th class="r">Cumulative revenue</th><th class="r">Share of revenue</th><th>Data from</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">Perps (incl. HIP-3)</td><td class="r">$1.72B</td><td class="r">$1.41B</td><td class="r">95.3%</td><td>2024-12-23</td></tr>
+        <tr><td class="nm">Spot order book</td><td class="r">$71.9M</td><td class="r">$56.2M</td><td class="r">3.8%</td><td>2024-12-23</td></tr>
+        <tr><td class="nm">HyperEVM gas<small>burned</small></td><td class="r">$17.0M</td><td class="r">$17.0M</td><td class="r">1.1%</td><td>2025-02-22</td></tr>
+        <tr><td class="nm">HIP-4 outcome markets</td><td class="r">$402K</td><td class="r">$364.9K</td><td class="r">&lt;0.1%</td><td>2026-05-02</td></tr>
+        <tr class="hl"><td class="nm">Total</td><td class="r">$1.81B</td><td class="r">$1.48B</td><td class="r">100%</td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Source: <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> citing DefiLlama, through November 29, 2026. DefiLlama's free data starts in December 2024, so this is not Hyperliquid's full history.</p>
+  </div>
+
+  <div class="note"><p>Twelve-month revenue is $684.0M, a price-to-sales ratio of 23.6x. Annualised, buybacks retire 5.7% of HYPE's market cap a year. Of the 138 buyback programmes DefiLlama tracks, Hyperliquid alone accounts for half of all 30-day buyback dollars.</p></div>
+</section>
+
+<section id="en-s3">
+  <h2>How HIP-3 changed volume: stocks are now the second engine</h2>
+  <p class="sub">HIP-3 went live on October 13, 2025, letting any team that stakes 500,000 HYPE deploy its own perp markets. A year later, it is the biggest variable in Hyperliquid's story.</p>
+
+  <div class="prose">
+    <p class="lede">According to a Delphi Digital analysis on November 19, stocks and commodities now make up 69% of Hyperliquid volume outside BTC and ETH. A year ago, altcoins held 94% of that slice. Daily volume in stock and commodity perps grew from about $140M to more than $4B.</p>
+    <p>On November 30, only 4 of the 10 registered HIP-3 deployers still had live markets: 179 markets with $2.19B of open interest in total. trade.xyz alone runs 125 markets with $2.13B, or 97%. In the December 1 API snapshot, trade.xyz's most traded tickers were ANT, SKHX, SP500, XYZ100, SOXL and NVDA. SKHX tracks SK Hynix.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Asset class</th><th class="r">Markets</th><th class="r">Open interest</th><th class="r">Share of HIP-3 OI</th><th class="r">Share of total volume</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td class="nm">Stocks</td><td class="r">146</td><td class="r">$1.38B</td><td class="r">63%</td><td class="r">29%</td></tr>
+        <tr><td class="nm">Indices</td><td class="r">5</td><td class="r">$419.4M</td><td class="r">19%</td><td class="r">7.3%</td></tr>
+        <tr><td class="nm">Commodities</td><td class="r">9</td><td class="r">$340.2M</td><td class="r">16%</td><td class="r">2.9%</td></tr>
+        <tr><td class="nm">FX</td><td class="r">3</td><td class="r">$35.1M</td><td class="r">1.6%</td><td class="r">0.1%</td></tr>
+        <tr><td class="nm">Crypto</td><td class="r">7</td><td class="r">$6.7M</td><td class="r">0.3%</td><td class="r">&lt;0.1%</td></tr>
+        <tr><td class="nm">Pre-IPO</td><td class="r">2</td><td class="r">$3.7M</td><td class="r">0.2%</td><td class="r">&lt;0.1%</td></tr>
+        <tr><td class="nm">Rates and untagged</td><td class="r">7</td><td class="r">$4.6M</td><td class="r">0.2%</td><td class="r">&lt;0.1%</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Source: <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>, grouped by the perpCategories tag in Hyperliquid's API, November 30, 2026. HIP-3 traders paid $12.6M in fees over 30 days, $12.2M of it on trade.xyz markets.</p>
+  </div>
+
+  <h3>Volume follows the New York calendar</h3>
+  <div class="prose">
+    <p>The chart at the top of this page is the key evidence for this section. From November 18 to 29, HIP-3 took 40% to 49% of total volume on US trading days, fell to 13% to 21% on both weekends, and dropped to 35% on Thanksgiving (the 26th), when US markets were closed. trade.xyz's daily volume reached $7.6B on a Monday and fell to $424M on a Saturday.</p>
+    <p>This cuts both ways. On the positive side, Hyperliquid has its first revenue stream that doesn't move in lockstep with crypto; Delphi estimates revenue from non-crypto markets grew about sixfold during quiet crypto periods. On the other side, these markets <strong>keep trading 24/7 while the underlying stocks are closed</strong>, so weekend prices are discovered only on the perp's own order book, with no external anchor for the oracle. The weekend collapse in volume suggests most traders know this.</p>
+  </div>
+
+  <div class="warn"><p>HIP-3's risk is concentrated almost entirely in one deployer. 21Shares lists single-builder concentration as HIP-3's top risk. Deployers are responsible for oracles, leverage and settlement, and can have their stake slashed if they get it wrong. For traders, though, slashing doesn't make anyone whole: slashed HYPE is burned, not paid to affected users.</p></div>
+</section>
+
+<section id="en-s4">
+  <h2>Two new revenue lines: outcome markets and stablecoin reserve yield</h2>
+  <p class="sub">One is still small. The other may matter more than HIP-3.</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th></th><th>HIP-4 outcome markets</th><th>AQAv2 (USDC as aligned quote asset)</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">Launch</td><td>Mainnet May 2, 2026; opened to outside deployers August 29</td><td>Coinbase named USDC treasury deployer May 14; activated August 26</td></tr>
+        <tr><td class="nm">Mechanism</td><td>Fully collateralised binary and multi-outcome contracts, no leverage, no liquidations, settled in USDC</td><td>About 90% of the yield on USDC reserves held on Hyperliquid goes to the Assistance Fund to buy HYPE; USDH is being wound down</td></tr>
+        <tr><td class="nm">Size</td><td>$312.0M volume since launch, $79.5M in the last 30 days (DefiLlama, as of Nov 2); $364.9K cumulative revenue</td><td>About $5B of USDC onchain; 21Shares estimates $135M–$160M a year</td></tr>
+        <tr><td class="nm">Assessment</td><td>Still a rounding error next to Kalshi and Polymarket; early volume was helped by rebate campaigns</td><td>Revenue that doesn't depend on volume, a hedge against quiet trading; size depends on onchain USDC balances and interest rates</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Sources: <a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">crypto.news (HIP-4)</a>, <a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">crypto.news (AQAv2)</a>, <a href="https://www.21shares.com/en-eu/insights/hyperliquid-fees-revenue-h1-2026">21Shares</a>, <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>. HIP-4 volume varies widely between trackers; another source put cumulative volume above $350M as of September 25.</p>
+  </div>
+  <div class="prose">
+    <p>If 21Shares' estimate holds, reserve yield could fund buybacks worth about 20% of current revenue each year, and it <strong>moves with onchain USDC balances and dollar interest rates, not with volume</strong>. It is the first time Hyperliquid has had something close to steady interest income. One caveat: DefiLlama has counted this yield as revenue since August 27, so recent revenue figures already include it. Don't add it on top when estimating.</p>
+  </div>
+</section>
+
+<section id="en-s5">
+  <h2>Distribution layer: 10% of volume, nearly double the cost</h2>
+  <p class="sub">Builder codes let wallets and apps add up to 10 basis points on every fill. They don't route much volume, but they aren't cheap for users.</p>
+
+  <div class="prose">
+    <p class="lede">The 164 builder-code frontends DefiLlama tracks routed $6.25B of perp volume over 7 days, about 10.6% of Hyperliquid's $59.06B, and collected $2.66M in builder fees. That works out to an extra <strong>4.3 basis points</strong> per trade on average, close to the protocol's 4.5 bps base taker fee. In other words, users trading through wallets and apps pay almost twice what they would trading directly on the official frontend.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Frontend</th><th>Type</th><th class="r">24h perp volume</th><th class="r">30-day builder fees</th><th class="r">All-time builder fees</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">fomo</td><td>Social trading app</td><td class="r">$316.1M</td><td class="r">$2.46M</td><td class="r">$5.89M</td></tr>
+        <tr><td class="nm">Trust Wallet</td><td>Wallet</td><td class="r">$62.1M</td><td class="r">$2.40M</td><td class="r">$6.51M</td></tr>
+        <tr><td class="nm">Phantom</td><td>Wallet</td><td class="r">$102.6M</td><td class="r">$1.73M</td><td class="r">$29.16M</td></tr>
+        <tr><td class="nm">MetaMask</td><td>Wallet</td><td class="r">$46.5M</td><td class="r">$1.47M</td><td class="r">$14.60M</td></tr>
+        <tr><td class="nm">Rabby</td><td>Wallet</td><td class="r">$48.5M</td><td class="r">$762K</td><td class="r">$3.35M</td></tr>
+        <tr><td class="nm">HyperDash</td><td>Data and copy-trading terminal</td><td class="r">$70.3M</td><td class="r">$646K</td><td class="r">—</td></tr>
+        <tr><td class="nm">Liquid</td><td>Multi-market trading app</td><td class="r">$133.6M</td><td class="r">$473K</td><td class="r">$2.60M</td></tr>
+        <tr><td class="nm">Insilico Terminal</td><td>Pro execution terminal</td><td class="r">$62.0M</td><td class="r">$255K</td><td class="r">$4.39M</td></tr>
+        <tr><td class="nm">Based</td><td>Trading app</td><td class="r">$3.0M</td><td class="r">$30K</td><td class="r">$15.38M</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Source: <a href="https://defillama.com/protocols/hyperliquid-builder">DefiLlama</a>, December 1, 2026; all-time builder fees from <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> citing DefiLlama, November 30. Sorted by 30-day builder fees.</p>
+  </div>
+
+  <div class="prose">
+    <p>Two trends show up here. First, <strong>wallets are replacing pro terminals as the most lucrative entry point</strong>. Trust Wallet's 24-hour volume is about the same as Insilico's, but its 30-day builder fees are nearly 10 times higher, because wallet users aren't price-sensitive. Second, <strong>early leaders are falling behind</strong>. Based has collected $15.38M all-time, second on the list, but now routes only $3M a day; pvp.trade looks similar. Loyalty in this layer is low, and whoever sits closest to the user takes the flow.</p>
+    <p>From Hyperliquid's side, 7-day builder fees of $2.66M equal about 15% of weekly protocol revenue. That is the price of outsourcing user acquisition: the protocol doesn't need to build a wallet, but it lets frontends keep a slice of fees that never reaches the buyback.</p>
+  </div>
+</section>
+
+<section id="en-s6">
+  <h2>HLP and liquidations: losses are getting smaller, and so is the vault</h2>
+  <p class="sub">HLP is the community vault that makes markets and takes over liquidations. Its record is the best test of whether the liquidation system holds up under stress.</p>
+
+  <div class="prose">
+    <p class="lede">On November 30, the HLP vault held $153.9M, a quarter of its $603.9M peak on September 3, 2025. Its time-weighted return was 9.68% over 12 months and 1.49% over the last 30 days, with $141.2M of cumulative profit since launch. Only 3 of the 34 full months since January 2024 lost money; the worst was −0.65% in November 2025.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Date</th><th>Event</th><th class="r">HLP loss</th><th>Outcome</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">2025-03</td><td class="nm">JELLY manipulation</td><td class="r neg">~$12M</td><td>Validators voted to delist the market and settle at a favourable price, sparking a decentralisation debate</td></tr>
+        <tr><td class="mono">2025-03-12</td><td class="nm">50x ETH whale "strategic liquidation"</td><td class="r neg">~$4M</td><td>Leverage caps on major coins lowered</td></tr>
+        <tr><td class="mono">2026-04-09</td><td class="nm">FARTCOIN self-liquidation</td><td class="r neg">~$1.5M</td><td>Triggered ADL on two short traders; reported as market dynamics rather than an exploit</td></tr>
+        <tr><td class="mono">2026-11-01</td><td class="nm">XPL falls 18% in one minute</td><td class="r neg">$555,787</td><td>HLP's liquidator vault took over a $12.18M long and sold it over 75 minutes; no official statement found</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Sources: <a href="https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation">Cointelegraph</a>, <a href="https://hyperacademy.io/en/articles/hyperliquid-security-and-hack-risk">Hyperacademy</a>, <a href="https://www.totalis.trade/blogs/hyperliquid/hyperliquid-vaults-hlp">Totalis</a>, <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>. 2025 loss figures come from secondary summaries and have not been checked fill by fill onchain.</p>
+  </div>
+
+  <div class="prose">
+    <p>Each of the two 2026 incidents cost less than 1% of the vault. Castle's drawdown figures agree: since March 2025, no drawdown has exceeded 0.91%. Manipulators haven't gone away; they have moved to thinner small caps such as FARTCOIN and XPL. A security review found that, as of August 2026, <strong>there had been no verified case of an attacker taking user funds through a contract, bridge or consensus flaw</strong>. User-level losses have come mostly from leaked keys and phishing.</p>
+    <p>The vault's shrinking size is a signal in itself. Depositors left even with a 9.68% twelve-month return, which suggests that return no longer pays for the tail risk HLP carries. The smaller the vault, the less it can absorb in a crash, pushing more pressure onto ADL and the onchain backstop liquidators.</p>
+  </div>
+</section>
+
+<section id="en-s7">
+  <h2>HYPE supply and demand: buybacks are hard-coded, sell-side supply rests on a promise</h2>
+  <p class="sub">Demand is mechanical. Supply is discretionary. This is the most overlooked asymmetry in HYPE.</p>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Item</th><th class="r">Value</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">HYPE price</td><td class="r">$69.6</td><td>Official API mark price, 05:59 UTC December 1; about 25% below a month earlier</td></tr>
+        <tr><td class="nm">Total supply</td><td class="r">949.2M</td><td>CoinMarketCap figure, excluding Assistance Fund holdings; the API reports 998.7M</td></tr>
+        <tr><td class="nm">Staked</td><td class="r">436.8M (46.0%)</td><td>27 active validators of 35 registered, 6 jailed</td></tr>
+        <tr><td class="nm">Staking APR</td><td class="r">2.18%</td><td>After commission; the rate is inversely proportional to the square root of total stake</td></tr>
+        <tr><td class="nm">Stake on Foundation validators</td><td class="r neg">47.5%</td><td>The Hyper Foundation's 5 validators</td></tr>
+        <tr class="hl"><td class="nm">30-day buybacks</td><td class="r">$76.1M, ~1.1M HYPE</td><td>Converted at the current price</td></tr>
+        <tr class="hl"><td class="nm">Scheduled unlock, December 6</td><td class="r">~9.92M HYPE</td><td>Core contributor tranche in Tokenomist's schedule, about $690M at the current price</td></tr>
+        <tr><td class="nm">Actual team distributions</td><td class="r">Far below schedule</td><td>~140K HYPE in February, 433,025 in August; 60,000 unstaked on November 28 for distribution on December 6</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">Sources: <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> (staking and validators, November 30), <a href="https://tokenomist.ai/hyperliquid">Tokenomist</a>, <a href="https://www.hypewatch.io/blog/hype-token-unlock-february-2026">HypeWatch</a>, <a href="https://crypto.news/hype-team-unlock-sends-433025-tokens-toward-exchanges/">crypto.news</a>, <a href="https://www.tokenpost.com/news/business/64116">TokenPost</a>. Core contributors hold 23.8% of total supply, vesting linearly over 24 months after a one-year cliff, ending in 2027.</p>
+  </div>
+
+  <div class="prose">
+    <p>Scheduled unlocks and actual distributions differ by two orders of magnitude, so HYPE's net supply is really set by the team's decision each month. That decision has been restrained so far, but it isn't written into any contract. <strong>If the team distributed the full scheduled amount in a given month, new supply would be about 9 times a month of buybacks.</strong> For holders, the actual distribution on the 6th of each month matters more than any revenue figure.</p>
+    <p>Validator concentration is the other structural issue. Foundation validators hold nearly half of all stake, close enough to swing votes on their own. In the 2025 JELLY episode, validators stopped the losses by voting to delist a market. Until that share falls meaningfully, "decentralised exchange" still deserves an asterisk at the governance level.</p>
+  </div>
+</section>
+
+<section id="en-s8">
+  <h2>2026 timeline</h2>
+  <p class="sub">Key events in order, tagged by type.</p>
+  <ol class="tl">
+    <li><span class="dt">Jan 4</span><span class="tg">Governance</span><span class="ev">Validators vote to treat HYPE held by the Assistance Fund as burned. <a href="https://castlelabs.io/research/hyperliquid">Source</a></span></li>
+    <li><span class="dt">Apr 9</span><span class="tg r">Risk</span><span class="ev">FARTCOIN self-liquidation triggers ADL; HLP loses about $1.5M. <a href="https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation">Source</a></span></li>
+    <li><span class="dt">May 2</span><span class="tg p">Product</span><span class="ev">HIP-4 outcome markets go live on mainnet, starting with a daily-settling BTC binary. <a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">Source</a></span></li>
+    <li><span class="dt">May 14</span><span class="tg p">Product</span><span class="ev">Coinbase becomes USDC treasury deployer, with Circle handling cross-chain infrastructure; USDH begins winding down. <a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">Source</a></span></li>
+    <li><span class="dt">May–Jun</span><span class="tg r">Regulation</span><span class="ev">The UK FCA and Singapore's MAS reportedly add Hyperliquid to their warning lists. <a href="https://coinpedia.org/news/hyperliquid-sfc-warning-raises-fresh-questions-over-hype/">Source</a></span></li>
+    <li><span class="dt">Jul</span><span class="tg">Market</span><span class="ev">First full week in which real-world-asset perps out-trade crypto-native markets, at about 52% to 54% of weekly volume. <a href="https://cryptonews.net/news/market/33779094/">Source</a></span></li>
+    <li><span class="dt">Aug 26</span><span class="tg p">Product</span><span class="ev">AQAv2 goes live; about 90% of USDC reserve yield funds HYPE buybacks. <a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">Source</a></span></li>
+    <li><span class="dt">Aug 29</span><span class="tg p">Product</span><span class="ev">HIP-4 opens to outside deployers; daily volume roughly triples within three days. <a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">Source</a></span></li>
+    <li><span class="dt">Sep 23</span><span class="tg">Market</span><span class="ev">Open interest peaks at $9.06B (DefiLlama). <a href="https://castlelabs.io/research/hyperliquid">Source</a></span></li>
+    <li><span class="dt">Nov 1</span><span class="tg r">Risk</span><span class="ev">XPL falls 18% in one minute; HLP's liquidator vault loses $555,787. <a href="https://www.totalis.trade/blogs/hyperliquid/hyperliquid-vaults-hlp">Source</a></span></li>
+    <li><span class="dt">Nov 18</span><span class="tg r">Regulation</span><span class="ev">Hong Kong's SFC adds "Hyperliquid / Hyperliquid Hong Kong" to its alert list of suspicious virtual asset trading platforms. It is an investor warning, not a ban or asset freeze. <a href="https://coinpedia.org/news/hyperliquid-sfc-warning-raises-fresh-questions-over-hype/">Source</a></span></li>
+    <li><span class="dt">Nov 19</span><span class="tg">Market</span><span class="ev">Delphi Digital: stocks and commodities make up 69% of volume outside BTC and ETH. <a href="https://cryptonews.net/news/market/33779094/">Source</a></span></li>
+    <li><span class="dt">Dec 1</span><span class="tg">Market</span><span class="ev">Per an SEC filing, Franklin Templeton's crypto index ETF adds HYPE as its eighth asset. <a href="https://bitcoinworld.co.in/hyperliquid-hype-price-rally-etf-inclusion">Source</a></span></li>
+    <li><span class="dt">Dec 6</span><span class="tg">Token</span><span class="ev">Next team distribution date. Scheduled tranche ~9.92M HYPE; 60,000 known to be unstaked. <a href="https://www.tokenpost.com/news/business/64116">Source</a></span></li>
+  </ol>
+</section>
+
+<section id="en-s9">
+  <h2>Risks and metrics to watch</h2>
+  <p class="sub">Four structural risks, and eight metrics that should show changes early.</p>
+
+  <div class="prose">
+    <p><strong>Regulation.</strong> The warnings in Hong Kong, the UK and Singapore don't affect trading today, but they raise compliance costs for centralised entry points, and wallets and exchange frontends may geoblock some users as a result. Equity perps are where regulators are most likely to step in.</p>
+    <p><strong>Concentration.</strong> 97% of HIP-3 open interest sits with one deployer, 47.5% of stake with Foundation validators, and 67% of core volume in one coin. A problem at any one of these points would not stay local.</p>
+    <p><strong>Cyclicality.</strong> Revenue comes almost entirely from fees, open interest is down 30% in 30 days, and HYPE fell about 25% in a month. Reserve yield offsets some of this, but not enough yet to change how cyclical revenue is.</p>
+    <p><strong>Price discovery.</strong> Equity perps keep trading while their reference markets are closed, weekend volume collapses, and the oracle has no external anchor. If a major corporate event lands on a weekend, these markets will be the first to be stress-tested.</p>
+  </div>
+
+  <h3>Metrics worth tracking weekly</h3>
+  <div class="watch">
+    <div><div class="t">HIP-3 volume share, weekdays vs. weekends</div><div class="m">Now: 40%–49% vs. 13%–21%</div><div class="d">A narrowing gap means weekend liquidity is improving. A widening gap means equity perps are still a shadow of US trading hours.</div></div>
+    <div><div class="t">Open interest outside trade.xyz</div><div class="m">Now: ~$64M, 3%</div><div class="d">Tells you whether HIP-3 is an open platform or a single partnership.</div></div>
+    <div><div class="t">Protocol revenue as a share of fees</div><div class="m">Now: 77% (82% cumulative)</div><div class="d">A steady decline means deployers and frontends are keeping a growing slice.</div></div>
+    <div><div class="t">Actual team distribution on the 6th of each month</div><div class="m">Scheduled: ~9.9M HYPE / month</div><div class="d">Compare it with that month's buybacks to see which way net supply is moving.</div></div>
+    <div><div class="t">HLP vault size</div><div class="m">Now: $153.9M, peak $603.9M</div><div class="d">Sets how much a crash can be absorbed before losses are pushed onto ADL.</div></div>
+    <div><div class="t">Stake on Foundation validators</div><div class="m">Now: 47.5%</div><div class="d">Until it falls below one-third, governance decentralisation deserves a discount.</div></div>
+    <div><div class="t">USDC balance onchain</div><div class="m">Now: ~$5B</div><div class="d">Directly determines how much volume-independent buyback funding AQAv2 provides.</div></div>
+    <div><div class="t">Share of volume routed by builders</div><div class="m">Now: ~10.6%</div><div class="d">A rising share means wallet distribution is working, and that users' average trading cost is rising too.</div></div>
+  </div>
+</section>
+
+<section id="en-s10">
+  <h2>Sources and methods</h2>
+  <div class="src">
+    <p>Where sources disagree on the same metric, this report keeps and explains the difference rather than averaging or picking one.</p>
+    <p><strong>Volume.</strong> The official API showed $11.58B at 05:59 UTC on December 1, an instant sum of rolling 24-hour volume across all core and HIP-3 markets. CoinMarketCap showed $10.08B on November 30. Cross-venue comparisons use CoinMarketCap throughout.</p>
+    <p><strong>Open interest.</strong> This report uses Castle Labs' $5.28B. Multiplying the API's open interest field by mark price gives roughly double that, because the API counts both long and short sides; Castle halves it.</p>
+    <p><strong>HIP-3 share.</strong> 24-hour volume share (API, about 38% to 39%), 7-day volume share (Castle, 41%), open interest share (41%) and share of gross fees (21Shares, 11.2% in H1) are four different metrics and are not interchangeable.</p>
+    <ol>
+      <li>Hyperliquid official Info API: <span class="mono">metaAndAssetCtxs</span>, <span class="mono">perpDexs</span>, <span class="mono">spotMetaAndAssetCtxs</span>; author's calculations, 05:59 UTC, December 1, 2026.</li>
+      <li><a href="https://castlelabs.io/research/hyperliquid">Castle Labs: Hyperliquid Revenue and Stats</a>, updated November 30, 2026.</li>
+      <li><a href="https://defillama.com/protocols/hyperliquid-builder">DefiLlama: Hyperliquid Builder Protocols</a>, December 1, 2026.</li>
+      <li><a href="https://www.21shares.com/en-eu/insights/hyperliquid-fees-revenue-h1-2026">21Shares: Hyperliquid's H1 2026 earnings</a>, August 20, 2026.</li>
+      <li><a href="https://cryptonews.net/news/market/33779094/">Crypto Briefing on Delphi Digital's analysis</a>, November 19, 2026.</li>
+      <li><a href="https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals">Hyperliquid Docs: HIP-3</a>, <a href="https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees">Fees</a>, <a href="https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes">Builder codes</a>.</li>
+      <li><a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">crypto.news: HIP-4</a>; <a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">crypto.news: AQAv2</a>.</li>
+      <li><a href="https://coinpedia.org/news/hyperliquid-sfc-warning-raises-fresh-questions-over-hype/">Coinpedia: Hong Kong SFC alert</a>, November 19, 2026.</li>
+      <li><a href="https://tokenomist.ai/hyperliquid">Tokenomist</a>, <a href="https://www.hypewatch.io/blog/hype-token-unlock-february-2026">HypeWatch</a>, <a href="https://crypto.news/hype-team-unlock-sends-433025-tokens-toward-exchanges/">crypto.news: August team distribution</a>, <a href="https://www.tokenpost.com/news/business/64116">TokenPost: November 28 unstake</a>.</li>
+      <li><a href="https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation">Cointelegraph: FARTCOIN ADL</a>, <a href="https://hyperacademy.io/en/articles/hyperliquid-security-and-hack-risk">Hyperacademy: security history</a>, <a href="https://www.totalis.trade/blogs/hyperliquid/hyperliquid-vaults-hlp">Totalis: HLP</a>.</li>
+      <li><a href="https://bitcoinworld.co.in/hyperliquid-hype-price-rally-etf-inclusion">BitcoinWorld: Franklin index ETF adds HYPE</a>.</li>
+      <li><a href="https://openchainbench.com/benchmarks/hyperliquid-hip3-deployers">OpenChainBench: HIP-3 deployer leaderboard</a>.</li>
+    </ol>
+  </div>
+  <footer>
+    <p>This is a research report, not investment advice. Prices, returns and volumes are historical and do not predict future results. Perpetual futures use leverage and can result in the loss of all capital.</p>
+    <p>By Xp (Onchain Notes). Disclosure: the author works at a trading strategy platform that operates on Hyperliquid. That platform is not discussed in this report.</p>
+    <p>Last updated: December 1, 2026</p>
+  </footer>
+</section>
+
+<nav class="related" aria-label="Related research"><a href="https://xp-lee.github.io/onchain-notes/">More from Onchain Notes</a><a href="https://xp-lee.github.io/hyperliquid-builder-fees/">Who Earns Hyperliquid’s Builder Fees?</a></nav></main>
+</div>
+</div></article><script>(function(){var q=new URL(location.href).searchParams.get('lang');var lang=document.documentElement.dataset.lang;if(q&&q!==lang&&(q==='en'||q==='zh')){location.replace(q==='zh'?'./zh/':'../');return;}document.querySelectorAll('.lang-switch a').forEach(function(a){a.addEventListener('click',function(){var sections=Array.from(document.querySelectorAll('section[id]')),s=sections.filter(function(s){return s.getBoundingClientRect().top<=innerHeight*.35}).pop();if(s){var target=a.hreflang==='en'?'en':'zh';a.hash=s.id.replace(/^(en|zh)-/,target+'-');}});});})();</script></body></html>
