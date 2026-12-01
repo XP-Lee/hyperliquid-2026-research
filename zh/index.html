@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172028">
+<title>Hyperliquid 2026：一家链上加密交易所，正在变成一个全天候的股票市场</title><meta name="description" content="截至2026年12月1日的 Hyperliquid 研究：HIP-3 股票永续、成交量、协议收入、HYPE 回购与供需、分发层、HLP 清算及风险。">
+<link rel="canonical" href="https://xp-lee.github.io/hyperliquid-2026-research/zh/"><link rel="alternate" hreflang="en" href="https://xp-lee.github.io/hyperliquid-2026-research/"><link rel="alternate" hreflang="zh-CN" href="https://xp-lee.github.io/hyperliquid-2026-research/zh/"><link rel="alternate" hreflang="x-default" href="https://xp-lee.github.io/hyperliquid-2026-research/">
+<link rel="stylesheet" href="../assets/styles.css"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Xp / Onchain Notes">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Hyperliquid 2026：一家链上加密交易所，正在变成一个全天候的股票市场">
+<meta property="og:description" content="截至2026年12月1日的 Hyperliquid 研究：HIP-3 股票永续、成交量、协议收入、HYPE 回购与供需、分发层、HLP 清算及风险。">
+<meta property="og:url" content="https://xp-lee.github.io/hyperliquid-2026-research/zh/">
+<meta property="og:image" content="https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png">
+<meta property="og:image:secure_url" content="https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HIP-3 share of Hyperliquid daily perp volume, November 18–29, 2026. Shares drop on weekends and the Thanksgiving US market holiday.">
+<meta property="article:author" content="https://x.com/xbxlxp_lee">
+<meta property="article:published_time" content="2026-12-01T00:00:00+08:00">
+<meta property="article:modified_time" content="2026-12-01T00:00:00+08:00">
+<meta property="article:section" content="Hyperliquid research">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@xbxlxp_lee">
+<meta name="twitter:creator" content="@xbxlxp_lee">
+<meta name="twitter:title" content="Hyperliquid 2026：一家链上加密交易所，正在变成一个全天候的股票市场">
+<meta name="twitter:description" content="截至2026年12月1日的 Hyperliquid 研究：HIP-3 股票永续、成交量、协议收入、HYPE 回购与供需、分发层、HLP 清算及风险。">
+<meta name="twitter:image" content="https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png">
+<meta name="twitter:image:alt" content="HIP-3 share of Hyperliquid daily perp volume, November 18–29, 2026. Shares drop on weekends and the Thanksgiving US market holiday."><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hyperliquid 2026：一家链上加密交易所，正在变成一个全天候的股票市场", "description": "截至2026年12月1日的 Hyperliquid 研究：HIP-3 股票永续、成交量、协议收入、HYPE 回购与供需、分发层、HLP 清算及风险。", "mainEntityOfPage": "https://xp-lee.github.io/hyperliquid-2026-research/zh/", "url": "https://xp-lee.github.io/hyperliquid-2026-research/zh/", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "Xp", "url": "https://x.com/xbxlxp_lee"}, "image": {"@type": "ImageObject", "url": "https://xp-lee.github.io/hyperliquid-2026-research/assets/social-card.png", "width": 1200, "height": 630}, "timeRequired": "PT15M", "isPartOf": {"@type": "Blog", "name": "Onchain Notes", "url": "https://xp-lee.github.io/onchain-notes/"}}</script></head>
+<body><nav class="lang-switch" aria-label="Language / 语言"><a href="../zh/" class="active" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a><a href="../" class="" lang="en" hreflang="en">EN</a></nav><article class="lang-pane lang-zh" lang="zh-CN"><header class="masthead">
+  <div class="wrap">
+    <div class="topbar">
+      <span><a class="home-link" href="https://xp-lee.github.io/onchain-notes/"><b>Onchain Notes</b></a> 研究专题</span>
+      <span>数据截至 2026 年 12 月 1 日</span>
+    </div>
+    <div class="mast-grid">
+      <div>
+        <h1>Hyperliquid 2026：一家链上加密交易所，正在变成一个全天候的股票市场</h1>
+        <p class="dek">它仍是链上永续合约的绝对头部，但成交的构成已经变了：将近四成的成交量来自外部团队部署的股票、指数与商品合约。这份专题用官方 API 与公开数据拆解它的规模、收入、代币、分发层与风险，并列出接下来最值得盯的几个指标。</p><p class="publication"><a href="https://x.com/xbxlxp_lee">Xp</a> · 约 15 分钟阅读 · <time datetime="2026-12-01">2026 年 12 月 1 日</time> · 个人观点</p>
+      </div>
+      <figure class="rhythm" aria-label="2026 年 11 月 18 日至 29 日，HIP-3 市场占 Hyperliquid 每日永续成交量的比例">
+        <div class="cap-t">股票市场一休市，HIP-3 的份额就掉下来</div>
+        <div class="cap-s">HIP-3 市场占 Hyperliquid 每日永续成交量比例，11 月 18 日至 29 日。柱高满格为 50%</div>
+        <div class="cols">
+          <div class="col" style="height:82.6%"><span>41</span></div>
+          <div class="col" style="height:97.2%"><span>49</span></div>
+          <div class="col" style="height:81.2%"><span>41</span></div>
+          <div class="col we" style="height:26.4%"><span>13</span></div>
+          <div class="col we" style="height:42.8%"><span>21</span></div>
+          <div class="col" style="height:96.8%"><span>48</span></div>
+          <div class="col" style="height:95.4%"><span>48</span></div>
+          <div class="col" style="height:92.6%"><span>46</span></div>
+          <div class="col we" style="height:70%"><span>35</span></div>
+          <div class="col" style="height:79.6%"><span>40</span></div>
+          <div class="col we" style="height:31.4%"><span>16</span></div>
+          <div class="col we" style="height:35.4%"><span>18</span></div>
+        </div>
+        <div class="days">
+          <span><b>18</b>三</span><span><b>19</b>四</span><span><b>20</b>五</span><span><b>21</b>六</span><span><b>22</b>日</span><span><b>23</b>一</span><span><b>24</b>二</span><span><b>25</b>三</span><span><b>26</b>四*</span><span><b>27</b>五</span><span><b>28</b>六</span><span><b>29</b>日</span>
+        </div>
+        <div class="key"><span><i style="background:var(--sea-lt)"></i>美股交易日</span><span><i style="background:#E39A82"></i>周末与美股休市日</span><span>* 感恩节美股休市</span><span>虚线 = 25%</span></div>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="figs">
+    <div><span class="v">$11.6B</span><span class="k">24 小时永续成交，官方 API</span><span class="s">核心 $7.14B + HIP-3 $4.44B</span></div>
+    <div><span class="v">51%</span><span class="k">链上永续成交份额</span><span class="s">持仓份额 55%，CoinMarketCap / DefiLlama</span></div>
+    <div><span class="v">$76.1M</span><span class="k">30 天协议收入，全部用于回购 HYPE</span><span class="s">年化回购收益率 5.7%</span></div>
+    <div><span class="v">−30%</span><span class="k">持仓量较 9 月 23 日峰值 $9.06B</span><span class="s">现 $5.28B</span></div>
+    <div><span class="v">97%</span><span class="k">HIP-3 持仓集中在 trade.xyz 一家</span><span class="s">4 个部署方有在架市场</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="shell">
+
+<nav class="toc" aria-label="目录">
+  <ol>
+    <li><a href="#zh-s0"><span class="n">0</span>五个判断</a></li>
+    <li><a href="#zh-s1"><span class="n">1</span>规模与份额</a></li>
+    <li><a href="#zh-s2"><span class="n">2</span>收入与回购</a></li>
+    <li><a href="#zh-s3"><span class="n">3</span>HIP-3 改写了成交</a></li>
+    <li><a href="#zh-s4"><span class="n">4</span>新收入线</a></li>
+    <li><a href="#zh-s5"><span class="n">5</span>分发层</a></li>
+    <li><a href="#zh-s6"><span class="n">6</span>HLP 与清算</a></li>
+    <li><a href="#zh-s7"><span class="n">7</span>HYPE 的供需</a></li>
+    <li><a href="#zh-s8"><span class="n">8</span>2026 时间线</a></li>
+    <li><a href="#zh-s9"><span class="n">9</span>风险与观察指标</a></li>
+    <li><a href="#zh-s10"><span class="n">10</span>来源与口径</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<section id="zh-s0">
+  <h2>五个判断</h2>
+  <p class="sub">先给结论。每一条在后面的章节里都有数据支撑与出处。</p>
+  <ol class="judg">
+    <li><div>
+      <div class="t">份额稳住了，规模在收缩</div>
+      <div class="d">Hyperliquid 拿着链上永续 51% 的成交与 55% 的持仓，是 Lighter 的 5.2 倍、Aster 的 6.2 倍。但持仓量从 9 月 23 日的 $9.06B 回落到 $5.28B，30 天跌了 30%。它赢的是份额之争，躲不开的是整个加密市场的去杠杆。</div>
+    </div></li>
+    <li><div>
+      <div class="t">HIP-3 让它从加密交易所变成了"什么都能交易"的市场</div>
+      <div class="d">外部团队部署的市场贡献了约 39% 的成交与 41% 的持仓，主体是美股。成交份额跟着美股日历走：工作日 40% 到 49%，周末跌到 13% 到 21%。这是新增长，也是新的集中风险，因为 97% 的 HIP-3 持仓在 trade.xyz 一家。</div>
+    </div></li>
+    <li><div>
+      <div class="t">价值回流非常直接，供给侧却取决于团队的自律</div>
+      <div class="d">协议收入 100% 进入回购，30 天买入 $76.1M 的 HYPE，约 110 万枚。可按归属表，团队每月可解锁约 990 万枚，是回购量的 9 倍；实际发放一直远低于这个上限。HYPE 的净供给，现在靠的是一个没有写进合约的约定。</div>
+    </div></li>
+    <li><div>
+      <div class="t">分发层很薄，但很贵</div>
+      <div class="d">164 个 builder 前端 7 天只路由了约 10.6% 的成交，却平均每笔多收 4.3 个基点，几乎等于协议基础 taker 费率。经过钱包和 App 下单的用户，实际交易成本接近直接下单的两倍。增长最快的入口是钱包与社交 App，不是专业终端。</div>
+    </div></li>
+    <li><div>
+      <div class="t">主要风险已经从技术漏洞转向监管与治理</div>
+      <div class="d">2026 年的操纵事件给 HLP 造成的单次亏损都在 $1.5M 以内，远小于 2025 年 JELLY 事件。真正抬头的是另外三件事：香港、英国、新加坡的监管提示，验证者质押有 47.5% 集中在基金会节点，以及股票永续在法律上的灰区。</div>
+    </div></li>
+  </ol>
+</section>
+
+<section id="zh-s1">
+  <h2>规模与份额：赢下了链上，离中心化交易所还远</h2>
+  <p class="sub">链上竞争基本结束，下一个对手是中心化交易所和传统期货市场。</p>
+  <div class="prose">
+    <p class="lede">按官方 API 在 12 月 1 日 05:59 UTC 的快照，Hyperliquid 24 小时永续成交 $11.6B，其中 235 个核心市场 $7.14B、HIP-3 市场 $4.44B。CoinMarketCap 同期口径为 $10.08B（11 月 30 日）。两个口径都显示它的规模是第二名的五倍以上。</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>指标</th><th class="r">Hyperliquid</th><th class="r">Lighter</th><th class="r">Aster</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td class="nm">24 小时成交</td><td class="r">$10.08B</td><td class="r">$1.94B</td><td class="r">$1.62B</td></tr>
+        <tr><td class="nm">7 天成交</td><td class="r">$59.06B</td><td class="r">$11.83B</td><td class="r">$11.20B</td></tr>
+        <tr><td class="nm">持仓量（含 HIP-3）</td><td class="r">$5.28B</td><td class="r">$532.2M</td><td class="r">$1.05B</td></tr>
+        <tr><td class="nm">在架永续市场</td><td class="r">358</td><td class="r">205</td><td class="r">586</td></tr>
+        <tr><td class="nm">基础费率<small>taker / maker</small></td><td class="r">0.045% / 0.015%</td><td class="r">0% / 0%<br><small>标准账户</small></td><td class="r">0.04% / 0%</td></tr>
+        <tr><td class="nm">BTC 盘口深度<small>中间价 ±0.1% 内</small></td><td class="r">$39.6M</td><td class="r">$14.5M</td><td class="r">$13.6M</td></tr>
+        <tr><td class="nm">BTC $100 万市价单滑点</td><td class="r">0.93 bps</td><td class="r">1.9 bps</td><td class="r">0.90 bps</td></tr>
+        <tr class="hl"><td class="nm">30 天代币回购</td><td class="r">$76.1M</td><td class="r">$3.6M</td><td class="r">$2.8M</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>，2026 年 11 月 30 日。成交统一用 CoinMarketCap 口径，持仓与回购来自 DefiLlama 与各平台 API，深度与滑点为 Castle 每日盘口读数的中位数。</p>
+  </div>
+
+  <div class="prose">
+    <p>三件事值得注意。第一，Lighter 的标准账户费率是零，仍只有 Hyperliquid 五分之一的成交，说明在这个量级上，<strong>深度与产品广度比费率更能留住交易者</strong>。第二，Aster 在 ETH 大单滑点上反而更好（0.59 bps 对 1.4 bps），Hyperliquid 的流动性优势主要集中在 BTC。第三，回购规模差了 20 倍以上，这让 HYPE 的估值逻辑与竞争对手的代币完全不同。</p>
+    <p>但放到全市场看，距离仍然很大。11 月 19 日，Hyperliquid 24 小时成交只有币安合约的 14%（$9.53B 对 $67.98B）。它的核心市场也高度集中：BTC 一个币种占核心成交的 67.2%，BTC 与 ETH 合计 78.1%。12 月 1 日的快照里，HYPE、ZEC 各占约 7%，其余币种都不到 2%。现货一天只有约 $1.43 亿，不到永续的 1.3%。</p>
+  </div>
+</section>
+
+<section id="zh-s2">
+  <h2>收入与回购：一台把手续费直接换成代币的机器</h2>
+  <p class="sub">协议不留利润，收入全部变成 HYPE 的买盘。好处是价值回流透明，代价是收入完全跟着成交量走。</p>
+
+  <div class="flow" role="img" aria-label="30 天内交易者支付的手续费如何分配">
+    <div><span class="p">$99.2M</span><span class="w">交易者支付的手续费</span><span class="x">截至 11 月 29 日的 30 天，含永续、现货、HIP-3 与 HIP-4</span></div>
+    <div><span class="p">77%</span><span class="w">计为协议收入</span><span class="x">$76.1M，约 $2.5M 一天，排在所有加密协议第 3 位</span></div>
+    <div><span class="p">100%</span><span class="w">进入回购</span><span class="x">Assistance Fund 在链上自动买入 HYPE，买入的代币按验证者投票视为销毁</span></div>
+    <div><span class="p">23%</span><span class="w">流向别处</span><span class="x">builder 前端、HIP-3 部署方、HLP 金库（永续与现货手续费的 1%）</span></div>
+  </div>
+  <p class="cap">来源：<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> 引 DefiLlama，2026 年 11 月 30 日更新。DefiLlama 的收入口径自 8 月 27 日起还包含 USDC 储备收益分成。</p>
+
+  <h3>收入在一个区间里横盘</h3>
+  <figure>
+    <div role="img" aria-label="Hyperliquid 每周协议收入，2026 年 9 月 7 日至 11 月 23 日">
+      <div class="bar"><span class="l">9 月 7 日</span><span class="tr"><span class="f" style="width:76.3%"></span></span><span class="v">$15.50M</span></div>
+      <div class="bar"><span class="l">9 月 14 日</span><span class="tr"><span class="f" style="width:95.2%"></span></span><span class="v">$19.33M</span></div>
+      <div class="bar"><span class="l">9 月 21 日</span><span class="tr"><span class="f" style="width:92.3%"></span></span><span class="v">$18.74M</span></div>
+      <div class="bar"><span class="l">9 月 28 日</span><span class="tr"><span class="f" style="width:72.1%"></span></span><span class="v">$14.65M</span></div>
+      <div class="bar"><span class="l">10 月 5 日</span><span class="tr"><span class="f" style="width:70.8%"></span></span><span class="v">$14.39M</span></div>
+      <div class="bar"><span class="l">10 月 12 日</span><span class="tr"><span class="f" style="width:80.8%"></span></span><span class="v">$16.41M</span></div>
+      <div class="bar"><span class="l">10 月 19 日</span><span class="tr"><span class="f" style="width:72.6%"></span></span><span class="v">$14.74M</span></div>
+      <div class="bar"><span class="l">10 月 26 日</span><span class="tr"><span class="f" style="width:83.1%"></span></span><span class="v">$16.87M</span></div>
+      <div class="bar"><span class="l">11 月 2 日</span><span class="tr"><span class="f" style="width:78.4%"></span></span><span class="v">$15.92M</span></div>
+      <div class="bar"><span class="l">11 月 9 日</span><span class="tr"><span class="f" style="width:96.2%"></span></span><span class="v">$19.53M</span></div>
+      <div class="bar a"><span class="l">11 月 16 日</span><span class="tr"><span class="f" style="width:100%"></span></span><span class="v">$20.31M</span></div>
+      <div class="bar"><span class="l">11 月 23 日</span><span class="tr"><span class="f" style="width:87.8%"></span></span><span class="v">$17.83M</span></div>
+    </div>
+    <figcaption>每周协议收入。来源：DefiLlama，经 Castle Labs 整理。最近 12 周在 $14.4M 到 $20.3M 之间波动，没有明显趋势。</figcaption>
+  </figure>
+
+  <div class="prose">
+    <p>持仓量在 30 天里跌了 30%，周收入却仍在区间上沿。这说明成交更多来自换手而不是杠杆堆积，也部分得益于 HIP-3 股票市场在加密行情冷清时补上了成交量。</p>
+    <p>不过，"毛手续费"和"协议收入"之间的缺口正在扩大。21Shares 的半年度分析显示，2026 年上半年毛手续费同比增长 31% 至 $419.3M，核心协议收入却下降 3.8% 至 $305.3M，原因是 HIP-3 部署方最多可以拿走自己市场一半的手续费。从 2024 年 12 月 23 日至今的累计口径看，交易者共支付 $1.81B 手续费，其中 $1.48B 计为收入，比例是 82%；最近 30 天这一比例已经降到 77%。</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>产品线</th><th class="r">累计手续费</th><th class="r">累计收入</th><th class="r">占收入</th><th>起算日</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">永续（含 HIP-3）</td><td class="r">$1.72B</td><td class="r">$1.41B</td><td class="r">95.3%</td><td>2024-12-23</td></tr>
+        <tr><td class="nm">现货订单簿</td><td class="r">$71.9M</td><td class="r">$56.2M</td><td class="r">3.8%</td><td>2024-12-23</td></tr>
+        <tr><td class="nm">HyperEVM gas<small>直接销毁</small></td><td class="r">$17.0M</td><td class="r">$17.0M</td><td class="r">1.1%</td><td>2025-02-22</td></tr>
+        <tr><td class="nm">HIP-4 结果市场</td><td class="r">$402K</td><td class="r">$364.9K</td><td class="r">&lt;0.1%</td><td>2026-05-02</td></tr>
+        <tr class="hl"><td class="nm">合计</td><td class="r">$1.81B</td><td class="r">$1.48B</td><td class="r">100%</td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> 引 DefiLlama，截至 2026 年 11 月 29 日。DefiLlama 的免费数据从 2024 年 12 月起算，不是 Hyperliquid 的全部历史。</p>
+  </div>
+
+  <div class="note"><p>12 个月收入 $684.0M，市销率 23.6 倍。按年化计算，回购相当于每年买下 HYPE 市值的 5.7%，在 DefiLlama 追踪的 138 个回购项目里，它一家占了 30 天回购总额的一半。</p></div>
+</section>
+
+<section id="zh-s3">
+  <h2>HIP-3 改写了成交：股票成了第二条主线</h2>
+  <p class="sub">2025 年 10 月 13 日上线的 HIP-3，允许质押 50 万 HYPE 的团队部署自己的永续市场。一年后，它已经是 Hyperliquid 最大的变量。</p>
+
+  <div class="prose">
+    <p class="lede">据 Delphi Digital 11 月 19 日的分析，在 BTC 与 ETH 以外的成交里，股票与商品已经占到 69%；一年前，山寨币占这部分的 94%。股票与商品永续的日成交从约 $1.4 亿涨到超过 $40 亿。</p>
+    <p>11 月 30 日，10 个注册的 HIP-3 部署方里只有 4 个还有在架市场，合计 179 个市场、$2.19B 持仓。trade.xyz 一家有 125 个市场、$2.13B 持仓，占 97%。从 12 月 1 日的 API 快照看，trade.xyz 成交最大的几个合约代码依次是 ANT、SKHX、SP500、XYZ100、SOXL、NVDA，其中 SKHX 对应 SK 海力士。</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>资产类别</th><th class="r">市场数</th><th class="r">持仓</th><th class="r">占 HIP-3 持仓</th><th class="r">占全站成交</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td class="nm">股票</td><td class="r">146</td><td class="r">$1.38B</td><td class="r">63%</td><td class="r">29%</td></tr>
+        <tr><td class="nm">指数</td><td class="r">5</td><td class="r">$419.4M</td><td class="r">19%</td><td class="r">7.3%</td></tr>
+        <tr><td class="nm">商品</td><td class="r">9</td><td class="r">$340.2M</td><td class="r">16%</td><td class="r">2.9%</td></tr>
+        <tr><td class="nm">外汇</td><td class="r">3</td><td class="r">$35.1M</td><td class="r">1.6%</td><td class="r">0.1%</td></tr>
+        <tr><td class="nm">加密</td><td class="r">7</td><td class="r">$6.7M</td><td class="r">0.3%</td><td class="r">&lt;0.1%</td></tr>
+        <tr><td class="nm">Pre-IPO</td><td class="r">2</td><td class="r">$3.7M</td><td class="r">0.2%</td><td class="r">&lt;0.1%</td></tr>
+        <tr><td class="nm">利率与未分类</td><td class="r">7</td><td class="r">$4.6M</td><td class="r">0.2%</td><td class="r">&lt;0.1%</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>，按 Hyperliquid API 的 perpCategories 标签汇总，2026 年 11 月 30 日。HIP-3 交易者 30 天共支付 $12.6M 手续费，其中 $12.2M 来自 trade.xyz 的市场。</p>
+  </div>
+
+  <h3>成交跟着纽约的日历走</h3>
+  <div class="prose">
+    <p>页首那张图是这一节最重要的证据。11 月 18 日到 29 日，美股交易日里 HIP-3 占全站成交 40% 到 49%；两个周末跌到 13% 到 21%；感恩节（26 日）美股休市，也回落到 35%。trade.xyz 的日成交在周一能到 $7.6B，周六只剩 $4.24 亿。</p>
+    <p>这有两层含义。好的一面，Hyperliquid 的收入第一次有了与加密行情不完全同步的来源，Delphi 认为非加密市场的收入在加密低迷期增长了约 6 倍。另一面，这批市场<strong>在现货休市时仍然 24 小时可交易</strong>，周末的价格只能由永续自己的订单簿发现，预言机缺少外部锚。成交量在这个时段骤降，正好说明大部分交易者也知道这一点。</p>
+  </div>
+
+  <div class="warn"><p>HIP-3 的风险几乎全部集中在一家部署方。21Shares 把"单一 builder 集中度"列为 HIP-3 的第一风险。部署方要对预言机、杠杆与结算负责，出错时会被罚没质押；但对交易者来说，罚没并不能弥补损失，被罚没的 HYPE 会直接销毁，不会分给受影响的用户。</p></div>
+</section>
+
+<section id="zh-s4">
+  <h2>两条新收入线：结果市场与稳定币储备收益</h2>
+  <p class="sub">一条还很小，另一条可能比 HIP-3 更重要。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th></th><th>HIP-4 结果市场</th><th>AQAv2（USDC 对齐报价资产）</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">上线</td><td>2026 年 5 月 2 日主网；8 月 29 日对外部部署方开放</td><td>5 月 14 日宣布 Coinbase 任 USDC 资金部署方，8 月 26 日激活</td></tr>
+        <tr><td class="nm">机制</td><td>全额抵押的二元与多结果合约，无杠杆、无清算，USDC 结算</td><td>Hyperliquid 上 USDC 储备约 90% 的收益交给 Assistance Fund 回购 HYPE；USDH 逐步退场</td></tr>
+        <tr><td class="nm">体量</td><td>上线以来成交 $312.0M，近 30 天 $79.5M（DefiLlama，截至 11 月 2 日）；累计收入 $364.9K</td><td>链上 USDC 约 $50 亿；21Shares 估算每年可带来 $1.35 亿至 $1.6 亿</td></tr>
+        <tr><td class="nm">判断</td><td>与 Kalshi、Polymarket 相比仍是零头，早期成交还有返佣活动的推动</td><td>与成交量无关的收入，能对冲交易淡季；规模取决于链上 USDC 余额与利率</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">crypto.news</a>、<a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">crypto.news（AQAv2）</a>、<a href="https://www.21shares.com/en-eu/insights/hyperliquid-fees-revenue-h1-2026">21Shares</a>、<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>。HIP-4 成交在不同追踪器之间差异较大，另一来源给出 9 月 25 日累计已超过 $3.5 亿。</p>
+  </div>
+  <div class="prose">
+    <p>如果 21Shares 的估算成立，储备收益每年能贡献相当于当前收入 20% 左右的回购资金，而且它<strong>不随成交量波动，只随链上 USDC 余额和美元利率波动</strong>。这是 Hyperliquid 第一次拥有一条接近"利息收入"的稳定现金流。需要注意的是，DefiLlama 已从 8 月 27 日起把这部分计入收入，所以近期收入数据已经包含它，不能再单独加上去估算。</p>
+  </div>
+</section>
+
+<section id="zh-s5">
+  <h2>分发层：10% 的成交，接近翻倍的成本</h2>
+  <p class="sub">builder code 让钱包和 App 在每笔成交上加收最多 10 个基点。它们路由的量不大，但对用户来说并不便宜。</p>
+
+  <div class="prose">
+    <p class="lede">DefiLlama 追踪的 164 个 builder 前端，7 天路由永续成交 $6.25B，约占 Hyperliquid 同期 $59.06B 的 10.6%，收取 builder 费 $2.66M。折算下来，经前端下单的成交平均多付 <strong>4.3 个基点</strong>，接近协议基础 taker 费率 4.5 个基点。也就是说，通过钱包和 App 交易的用户，交易成本几乎是直接在官方前端下单的两倍。</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>前端</th><th>类型</th><th class="r">24h 永续成交</th><th class="r">30 天 builder 费</th><th class="r">累计 builder 费</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">fomo</td><td>社交交易 App</td><td class="r">$316.1M</td><td class="r">$2.46M</td><td class="r">$5.89M</td></tr>
+        <tr><td class="nm">Trust Wallet</td><td>钱包</td><td class="r">$62.1M</td><td class="r">$2.40M</td><td class="r">$6.51M</td></tr>
+        <tr><td class="nm">Phantom</td><td>钱包</td><td class="r">$102.6M</td><td class="r">$1.73M</td><td class="r">$29.16M</td></tr>
+        <tr><td class="nm">MetaMask</td><td>钱包</td><td class="r">$46.5M</td><td class="r">$1.47M</td><td class="r">$14.60M</td></tr>
+        <tr><td class="nm">Rabby</td><td>钱包</td><td class="r">$48.5M</td><td class="r">$762K</td><td class="r">$3.35M</td></tr>
+        <tr><td class="nm">HyperDash</td><td>数据与跟单终端</td><td class="r">$70.3M</td><td class="r">$646K</td><td class="r">—</td></tr>
+        <tr><td class="nm">Liquid</td><td>多市场交易 App</td><td class="r">$133.6M</td><td class="r">$473K</td><td class="r">$2.60M</td></tr>
+        <tr><td class="nm">Insilico Terminal</td><td>专业执行终端</td><td class="r">$62.0M</td><td class="r">$255K</td><td class="r">$4.39M</td></tr>
+        <tr><td class="nm">Based</td><td>交易 App</td><td class="r">$3.0M</td><td class="r">$30K</td><td class="r">$15.38M</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://defillama.com/protocols/hyperliquid-builder">DefiLlama</a>，2026 年 12 月 1 日；累计 builder 费见 <a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a> 引 DefiLlama，11 月 30 日。按 30 天 builder 费排序。</p>
+  </div>
+
+  <div class="prose">
+    <p>这张表里有两个趋势。第一，<strong>钱包正在取代专业终端，成为最赚钱的入口</strong>。Trust Wallet 的 24 小时成交只有 Insilico 的水平，30 天 builder 费却接近后者的 10 倍，因为钱包用户对费率不敏感。第二，<strong>早期的头部正在掉队</strong>。Based 累计收了 $15.38M，排在第二，但现在一天只路由 $300 万；pvp.trade 的情况类似。这层的用户忠诚度很低，谁的入口离用户更近，谁就拿走流量。</p>
+    <p>从 Hyperliquid 自身看，builder 费 7 天 $2.66M，约为同期协议周收入的 15%。这是协议为外包获客支付的代价：它不需要自己做钱包，但要接受一部分手续费被前端截留，而且这部分不会进入回购。</p>
+  </div>
+</section>
+
+<section id="zh-s6">
+  <h2>HLP 与清算：亏损在变小，规模也在变小</h2>
+  <p class="sub">HLP 是社区金库，负责做市和承接清算。它的表现最能反映这套清算机制在压力下是否可靠。</p>
+
+  <div class="prose">
+    <p class="lede">11 月 30 日，HLP 金库规模 $153.9M，只有 2025 年 9 月 3 日峰值 $603.9M 的四分之一。过去 12 个月时间加权收益 9.68%，近 30 天 1.49%，开放以来累计盈利 $141.2M。2024 年以来的 34 个完整月份里只有 3 个月亏损，最差是 2025 年 11 月的 −0.65%。</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>日期</th><th>事件</th><th class="r">HLP 损失</th><th>结果</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">2025-03</td><td class="nm">JELLY 操纵</td><td class="r neg">约 $12M</td><td>验证者投票下架市场并按有利价格结算，引发去中心化争议</td></tr>
+        <tr><td class="mono">2025-03-12</td><td class="nm">ETH 50 倍巨鲸"主动清算"</td><td class="r neg">约 $4M</td><td>下调主流币杠杆上限</td></tr>
+        <tr><td class="mono">2026-04-09</td><td class="nm">FARTCOIN 自我清算</td><td class="r neg">约 $1.5M</td><td>触发 ADL，两名空头被动减仓；官方称属市场行为而非漏洞</td></tr>
+        <tr><td class="mono">2026-11-01</td><td class="nm">XPL 一分钟下跌 18%</td><td class="r neg">$555,787</td><td>HLP 清算金库承接 $1,218 万多单，75 分钟内卖出；未见官方说明</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation">Cointelegraph</a>、<a href="https://hyperacademy.io/en/articles/hyperliquid-security-and-hack-risk">Hyperacademy</a>、<a href="https://www.totalis.trade/blogs/hyperliquid/hyperliquid-vaults-hlp">Totalis</a>、<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>。2025 年的损失金额来自二手整理，未经链上逐笔核对。</p>
+  </div>
+
+  <div class="prose">
+    <p>2026 年的两起事件，单次亏损都不到金库规模的 1%。Castle 计算的最大回撤也印证了这一点：2025 年 3 月以后，没有一次超过 0.91%。操纵者的手法没有消失，只是目标转向流动性更差的小币种，例如 FARTCOIN 和 XPL。安全审计方的结论是，截至 2026 年 8 月，<strong>没有发生过攻击者通过合约、跨链桥或共识漏洞盗取用户资金的已证实事件</strong>；用户层面的损失主要来自私钥泄露和钓鱼。</p>
+    <p>但 HLP 规模萎缩本身就是一个信号。存款人在 12 个月 9.68% 的收益下选择离开，说明这个收益已经不足以补偿它承担的尾部风险。金库越小，在极端行情里能承接的清算仓位也越小，这会把更多压力推给 ADL 和链上的后备清算人。</p>
+  </div>
+</section>
+
+<section id="zh-s7">
+  <h2>HYPE 的供需：买盘写在协议里，卖盘靠承诺</h2>
+  <p class="sub">需求端是机械的，供给端是人为的。这是 HYPE 最容易被忽视的不对称。</p>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>项目</th><th class="r">数值</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">HYPE 价格</td><td class="r">$69.6</td><td>官方 API 标记价，12 月 1 日 05:59 UTC；约比一个月前低 25%</td></tr>
+        <tr><td class="nm">总供应</td><td class="r">949.2M</td><td>CoinMarketCap 口径，已扣除 Assistance Fund 持有量；API 口径为 998.7M</td></tr>
+        <tr><td class="nm">质押量</td><td class="r">436.8M（46.0%）</td><td>27 个活跃验证者，35 个注册，6 个被监禁</td></tr>
+        <tr><td class="nm">质押年化</td><td class="r">2.18%</td><td>扣佣金后；利率与质押总量的平方根成反比</td></tr>
+        <tr><td class="nm">基金会节点质押占比</td><td class="r neg">47.5%</td><td>Hyper Foundation 的 5 个验证者</td></tr>
+        <tr class="hl"><td class="nm">30 天回购</td><td class="r">$76.1M，约 110 万枚</td><td>按当前价格折算</td></tr>
+        <tr class="hl"><td class="nm">12 月 6 日计划解锁</td><td class="r">约 992 万枚</td><td>Tokenomist 归属表中的核心贡献者额度，按当前价格约 $6.9 亿</td></tr>
+        <tr><td class="nm">实际团队发放</td><td class="r">远低于计划</td><td>2 月约 14 万枚，8 月 433,025 枚；11 月 28 日解除质押 6 万枚，用于 12 月 6 日发放</td></tr>
+      </tbody>
+    </table>
+    <p class="cap">来源：<a href="https://castlelabs.io/research/hyperliquid">Castle Labs</a>（质押与验证者，11 月 30 日）、<a href="https://tokenomist.ai/hyperliquid">Tokenomist</a>、<a href="https://www.hypewatch.io/blog/hype-token-unlock-february-2026">HypeWatch</a>、<a href="https://crypto.news/hype-team-unlock-sends-433025-tokens-toward-exchanges/">crypto.news</a>、<a href="https://www.tokenpost.com/news/business/64116">TokenPost</a>。团队持有总量的 23.8%，一年锁定期后线性释放 24 个月，至 2027 年结束。</p>
+  </div>
+
+  <div class="prose">
+    <p>归属表上限和实际发放之间差了两个数量级，所以 HYPE 的净供给其实取决于团队每个月的决定。这个决定目前很克制，但它没有写进合约。<strong>如果某个月团队按上限发放，单月新增供给就会是一个月回购量的 9 倍。</strong>对持有者来说，每月 6 日的实际发放量，比任何收入数据都更值得追踪。</p>
+    <p>验证者集中度是另一个结构问题。基金会节点持有近一半质押，单靠自己就接近能左右投票结果。2025 年 JELLY 事件中，验证者正是通过投票下架市场来止损的。只要这个比例不明显下降，"去中心化交易所"在治理层面就仍然是一个需要打折扣的说法。</p>
+  </div>
+</section>
+
+<section id="zh-s8">
+  <h2>2026 年时间线</h2>
+  <p class="sub">按时间排列的关键事件，标签区分产品、风险与市场。</p>
+  <ol class="tl">
+    <li><span class="dt">01-04</span><span class="tg">治理</span><span class="ev">验证者投票通过，将 Assistance Fund 持有的 HYPE 视为销毁。<a href="https://castlelabs.io/research/hyperliquid">来源</a></span></li>
+    <li><span class="dt">04-09</span><span class="tg r">风险</span><span class="ev">FARTCOIN 自我清算触发 ADL，HLP 损失约 $1.5M。<a href="https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation">来源</a></span></li>
+    <li><span class="dt">05-02</span><span class="tg p">产品</span><span class="ev">HIP-4 结果市场主网上线，首个市场为每日结算的 BTC 二元合约。<a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">来源</a></span></li>
+    <li><span class="dt">05-14</span><span class="tg p">产品</span><span class="ev">Coinbase 成为 USDC 资金部署方，Circle 负责跨链基础设施，USDH 进入退场流程。<a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">来源</a></span></li>
+    <li><span class="dt">05 至 06 月</span><span class="tg r">监管</span><span class="ev">据报道，英国 FCA 与新加坡 MAS 先后将 Hyperliquid 列入警示名单。<a href="https://coinpedia.org/news/hyperliquid-sfc-warning-raises-fresh-questions-over-hype/">来源</a></span></li>
+    <li><span class="dt">07 月</span><span class="tg">市场</span><span class="ev">首次出现整周现实资产永续成交超过加密原生成交，约占周成交的 52% 至 54%。<a href="https://cryptonews.net/news/market/33779094/">来源</a></span></li>
+    <li><span class="dt">08-26</span><span class="tg p">产品</span><span class="ev">AQAv2 激活，USDC 储备收益约 90% 用于回购 HYPE。<a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">来源</a></span></li>
+    <li><span class="dt">08-29</span><span class="tg p">产品</span><span class="ev">HIP-4 向外部部署方开放，日成交三天内翻了约 3 倍。<a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">来源</a></span></li>
+    <li><span class="dt">09-23</span><span class="tg">市场</span><span class="ev">持仓量创下 $9.06B 峰值（DefiLlama 口径）。<a href="https://castlelabs.io/research/hyperliquid">来源</a></span></li>
+    <li><span class="dt">11-01</span><span class="tg r">风险</span><span class="ev">XPL 一分钟下跌 18%，HLP 清算金库亏损 $555,787。<a href="https://www.totalis.trade/blogs/hyperliquid/hyperliquid-vaults-hlp">来源</a></span></li>
+    <li><span class="dt">11-18</span><span class="tg r">监管</span><span class="ev">香港证监会将"Hyperliquid / Hyperliquid Hong Kong"列入可疑虚拟资产交易平台警示名单。这是投资者警示，不是封禁或冻结。<a href="https://coinpedia.org/news/hyperliquid-sfc-warning-raises-fresh-questions-over-hype/">来源</a></span></li>
+    <li><span class="dt">11-19</span><span class="tg">市场</span><span class="ev">Delphi Digital：股票与商品占非 BTC、ETH 成交的 69%。<a href="https://cryptonews.net/news/market/33779094/">来源</a></span></li>
+    <li><span class="dt">12-01</span><span class="tg">市场</span><span class="ev">据 SEC 文件，富兰克林邓普顿的加密指数 ETF 将 HYPE 纳入成分，成为第八个资产。<a href="https://bitcoinworld.co.in/hyperliquid-hype-price-rally-etf-inclusion">来源</a></span></li>
+    <li><span class="dt">12-06</span><span class="tg">代币</span><span class="ev">下一次团队发放日。计划额度约 992 万枚，已知解除质押 6 万枚。<a href="https://www.tokenpost.com/news/business/64116">来源</a></span></li>
+  </ol>
+</section>
+
+<section id="zh-s9">
+  <h2>风险与观察指标</h2>
+  <p class="sub">四个结构性风险，以及能提前看出变化的八个指标。</p>
+
+  <div class="prose">
+    <p><strong>监管。</strong>香港、英国、新加坡三地的警示目前都不影响交易，但它们会抬高中心化入口的合规成本，钱包和交易所前端可能因此地理封锁某些用户。股票永续是监管最可能介入的地方。</p>
+    <p><strong>集中。</strong>HIP-3 持仓 97% 在一个部署方，质押 47.5% 在基金会节点，核心成交 67% 在一个币种。任何一个节点出问题，影响都不是局部的。</p>
+    <p><strong>周期。</strong>收入几乎全部来自手续费，持仓 30 天下降 30%，HYPE 一个月跌了约 25%。储备收益能部分对冲，但规模还不足以改变收入的周期性。</p>
+    <p><strong>价格发现。</strong>股票永续在现货休市时仍可交易，周末成交量骤降，预言机缺少外部锚。一旦周末出现重大公司事件，这类市场会是第一个受压测试的地方。</p>
+  </div>
+
+  <h3>值得每周追踪的指标</h3>
+  <div class="watch">
+    <div><div class="t">HIP-3 成交份额的工作日与周末差</div><div class="m">现在：40%–49% 对 13%–21%</div><div class="d">差距缩小，说明周末流动性在改善；差距扩大，说明股票永续仍只是美股交易时段的影子。</div></div>
+    <div><div class="t">trade.xyz 以外部署方的持仓</div><div class="m">现在：约 $64M，占 3%</div><div class="d">衡量 HIP-3 是开放平台还是单一合作方。</div></div>
+    <div><div class="t">协议收入占手续费比例</div><div class="m">现在：77%，累计 82%</div><div class="d">持续下降，说明部署方和前端截留的部分在扩大。</div></div>
+    <div><div class="t">每月 6 日的团队实际发放</div><div class="m">计划：约 992 万枚 / 月</div><div class="d">与当月回购量对比，决定 HYPE 的净供给方向。</div></div>
+    <div><div class="t">HLP 金库规模</div><div class="m">现在：$153.9M，峰值 $603.9M</div><div class="d">它决定了极端行情下有多少清算能被吸收，而不是转嫁给 ADL。</div></div>
+    <div><div class="t">基金会节点质押占比</div><div class="m">现在：47.5%</div><div class="d">低于三分之一之前，治理去中心化仍要打折扣。</div></div>
+    <div><div class="t">链上 USDC 余额</div><div class="m">现在：约 $50 亿</div><div class="d">直接决定 AQAv2 能带来多少不依赖成交量的回购资金。</div></div>
+    <div><div class="t">builder 路由的成交占比</div><div class="m">现在：约 10.6%</div><div class="d">上升，说明钱包分发在起作用；同时用户的平均交易成本也在上升。</div></div>
+  </div>
+</section>
+
+<section id="zh-s10">
+  <h2>来源与口径</h2>
+  <div class="src">
+    <p>同一指标在不同来源间的差异，本文保留并说明，不取平均。</p>
+    <p><strong>成交量。</strong>官方 API 在 12 月 1 日 05:59 UTC 为 $11.58B，是所有核心与 HIP-3 市场滚动 24 小时成交的即时加总；CoinMarketCap 11 月 30 日为 $10.08B。跨平台比较一律使用 CoinMarketCap 口径。</p>
+    <p><strong>持仓量。</strong>本文采用 Castle Labs 的 $5.28B。直接用 API 字段乘以标记价会得到约两倍的数字，因为 API 同时计入多空两边；Castle 已做减半处理。</p>
+    <p><strong>HIP-3 份额。</strong>24 小时成交份额（API，约 38% 至 39%）、7 天成交份额（Castle，41%）、持仓份额（41%）与毛手续费份额（21Shares，上半年 11.2%）是四个不同指标，不能互换。</p>
+    <ol>
+      <li>Hyperliquid 官方 Info API：<span class="mono">metaAndAssetCtxs</span>、<span class="mono">perpDexs</span>、<span class="mono">spotMetaAndAssetCtxs</span>，本文自算，2026-12-01 05:59 UTC。</li>
+      <li><a href="https://castlelabs.io/research/hyperliquid">Castle Labs：Hyperliquid Revenue and Stats</a>，2026-11-30 更新。</li>
+      <li><a href="https://defillama.com/protocols/hyperliquid-builder">DefiLlama：Hyperliquid Builder Protocols</a>，2026-12-01。</li>
+      <li><a href="https://www.21shares.com/en-eu/insights/hyperliquid-fees-revenue-h1-2026">21Shares：Hyperliquid's H1 2026 earnings</a>，2026-08-20。</li>
+      <li><a href="https://cryptonews.net/news/market/33779094/">Crypto Briefing 转述 Delphi Digital 分析</a>，2026-11-19。</li>
+      <li><a href="https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals">Hyperliquid Docs：HIP-3</a>、<a href="https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees">Fees</a>、<a href="https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes">Builder codes</a>。</li>
+      <li><a href="https://crypto.news/hyperliquid-hip-4-volume-triples-after-open-rollout/">crypto.news：HIP-4</a>；<a href="https://crypto.news/hyperliquid-activates-aqav2-to-fund-hype-buybacks/">crypto.news：AQAv2</a>。</li>
+      <li><a href="https://coinpedia.org/news/hyperliquid-sfc-warning-raises-fresh-questions-over-hype/">Coinpedia：香港证监会警示</a>，2026-11-19。</li>
+      <li><a href="https://tokenomist.ai/hyperliquid">Tokenomist</a>、<a href="https://www.hypewatch.io/blog/hype-token-unlock-february-2026">HypeWatch</a>、<a href="https://crypto.news/hype-team-unlock-sends-433025-tokens-toward-exchanges/">crypto.news：8 月团队发放</a>、<a href="https://www.tokenpost.com/news/business/64116">TokenPost：11 月 28 日解除质押</a>。</li>
+      <li><a href="https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation">Cointelegraph：FARTCOIN ADL</a>、<a href="https://hyperacademy.io/en/articles/hyperliquid-security-and-hack-risk">Hyperacademy：安全事件史</a>、<a href="https://www.totalis.trade/blogs/hyperliquid/hyperliquid-vaults-hlp">Totalis：HLP</a>。</li>
+      <li><a href="https://bitcoinworld.co.in/hyperliquid-hype-price-rally-etf-inclusion">BitcoinWorld：富兰克林指数 ETF 纳入 HYPE</a>。</li>
+      <li><a href="https://openchainbench.com/benchmarks/hyperliquid-hip3-deployers">OpenChainBench：HIP-3 部署方排行</a>。</li>
+    </ol>
+  </div>
+  <footer>
+    <p>这是一份研究专题，不构成投资建议。文中价格、收益率与成交量均为历史数据，不预示未来表现。永续合约使用杠杆，可能导致本金全部损失。</p>
+    <p>作者 Xp（Onchain Notes）。利益披露：作者任职于在 Hyperliquid 上运营的一家交易策略平台，本文未讨论该平台。</p>
+    <p>最后更新：2026 年 12 月 1 日</p>
+  </footer>
+</section>
+
+<nav class="related" aria-label="Related research"><a href="https://xp-lee.github.io/onchain-notes/">返回 Onchain Notes</a><a href="https://xp-lee.github.io/hyperliquid-builder-fees/">Who Earns Hyperliquid’s Builder Fees?</a></nav></main>
+</div>
+</div></article><script>(function(){var q=new URL(location.href).searchParams.get('lang');var lang=document.documentElement.dataset.lang;if(q&&q!==lang&&(q==='en'||q==='zh')){location.replace(q==='zh'?'./zh/':'../');return;}document.querySelectorAll('.lang-switch a').forEach(function(a){a.addEventListener('click',function(){var sections=Array.from(document.querySelectorAll('section[id]')),s=sections.filter(function(s){return s.getBoundingClientRect().top<=innerHeight*.35}).pop();if(s){var target=a.hreflang==='en'?'en':'zh';a.hash=s.id.replace(/^(en|zh)-/,target+'-');}});});})();</script></body></html>
